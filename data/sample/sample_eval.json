@@ -124,5 +124,19 @@
     "question": "知识图谱里有没有记录转向助力泵发生过冷却液泄漏？如果没有，请说明转向助力泵实际记录过哪些故障现象？",
     "expected_entities": ["转向沉重"],
     "should_refuse": false
+  },
+  {
+    "id": "eval_019",
+    "category": "fuzzy_multi",
+    "question": "车子打方向盘特别费劲，而且最近开着开着偶尔曲轴那边的转速信号突然没了，分别可能涉及哪两个部件？",
+    "expected_entities": ["转向助力泵", "曲轴位置传感器"],
+    "should_refuse": false
+  },
+  {
+    "id": "eval_020",
+    "category": "fuzzy_multi",
+    "question": "排气管感觉憋着气出不来，同时进气量测得不准，而且仪表防抱死灯一直亮着，可能涉及哪三个部件？",
+    "expected_entities": ["三元催化器", "空气流量计", "ABS传感器"],
+    "should_refuse": false
   }
 ]
