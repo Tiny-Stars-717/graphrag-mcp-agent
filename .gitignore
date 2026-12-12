@@ -1,0 +1,28 @@
+# Private industrial datasets (NEVER commit raw data)
+data/private/
+
+# Secrets & local environment config
+.env
+.env.local
+Neo4j-*.txt
+
+# Vector DB & generated evaluation outputs
+chroma_db/
+eval_outputs/
+outputs/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
