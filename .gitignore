@@ -26,3 +26,17 @@ build/
 .DS_Store
 Thumbs.db
 *.log
+
+# Local-only files. Tracked public fixtures remain versioned.
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+Neo4j-*.txt
+/data/
+*.db
+*.sqlite*
+*.patch
+*.bundle
+*.jsonl

@@ -93,6 +93,7 @@ def _score_case(item: dict[str, Any], resp: AgentResponse) -> dict[str, Any]:
         "entity_hits": hits,
         "entity_recall": entity_recall,
         "passed": passed,
+        "all_entities_passed": passed and (should_refuse or hits == len(expected)),
         "tool_call_count": len(resp.tool_calls),
         "tool_ok": tool_ok,
         "latency_sec": resp.latency_sec,
